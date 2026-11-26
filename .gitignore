@@ -7,3 +7,6 @@ node_modules
 *.log
 .DS_Store
 *.tsbuildinfo
+
+/VIBE_CODING_PROMPT.md
+/SNACKOPS_项目介绍与演示讲稿.md
